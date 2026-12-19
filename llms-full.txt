@@ -1,0 +1,272 @@
+# You Are the Dataset: full slide text
+
+Slides from a 60-minute talk by Thosan Girisona (Data & ML Engineer, Insight Timer) at Festival & Expo Sains Data Nasional 2026, UIN Raden Intan Lampung: how data is born from what people do (one Blibli visit sent 167 tracking requests in a minute), how data infrastructure grew and what it costs, keeping data safe, what AI changes, and careers in data.
+
+Slides: https://thosangs.github.io/uinril-2026/
+Speaker: Thosan Girisona (Seceng), https://tukangdata.com
+
+## Slide 1
+Praktisi Mengajar · Festival & Expo Sains Data Nasional 2026 You are the dataset. Thosan Girisona (Seceng) · Data & ML Engineer, Insight Timer · LampungDev 167 tracking requests in one minute, and where your data goes next UIN Raden Intan Lampung · Tuesday, 22 December 2026
+
+## Slide 2
+Allow “App” to track your activity across other companies’ apps and websites? Your data will be used to deliver personalized ads to you. Ask App Not to Track Allow
+
+## Slide 3
+$10 billion What Meta expected to lose in 2022 because of that one popup. Source: CNBC, 2 Feb 2022 (estimate by Meta’s CFO)
+
+## Slide 4
+[Image: MacRumors, 3 Feb 2022] MacRumors · 3 Feb 2022
+
+## Slide 5
+The users stayed. The data left.
+
+## Slide 6
+So where does data come from?
+
+## Slide 7
+Who am I [Illustration: Photo of the speaker giving a talk, next to his career path as five logos joined by arrows: BPS, Bukalapak, eFishery, ZEALS and Insight Timer, the current one highlighted. Below, a parallel track: mentoring at dibimbing, starting during eFishery and still running today.]
+
+## Slide 8
+Part 1 / 5 Data
+
+## Slide 9
+[Illustration: Three ways data is born. First: census and surveys, someone asks you, once every 10 years. Transactions and tracking are still hidden.]
+
+## Slide 10
+[Image: detikFinance, 24 Jun 2026] detikFinance · 24 Jun 2026
+
+## Slide 11
+Economic Census 2026 251,000 officers went door to door, 15 June to 31 August 2026. BPS does this once every 10 years. Source: BPS via detikFinance and CNN Indonesia, Jun 2026
+
+## Slide 12
+[Illustration: Three ways data is born. Second: transactions, the cashier records it on every purchase. Census came before; tracking is still hidden.]
+
+## Slide 13
+[Image: Fortune IDN, 5 Jun 2026] Fortune IDN · 5 Jun 2026
+
+## Slide 14
+Indomaret, end of 2025 24,000+ stores. Every purchase at every till becomes rows in a database. Source: DNET disclosure via Fortune IDN, Jun 2026 · Databoks, Sep 2026
+
+## Slide 15
+[Illustration: A database table called sales with four rows (time, store, item, qty, price) for instant noodles, bottled tea, bread and mineral water, and next to it the paper receipt printed from those same rows, line for line. Example data.]
+
+## Slide 16
+[Illustration: Three ways data is born: census and surveys once every 10 years, transactions on every purchase, and now tracking, where the app records every tap, every second. The marks along the bottom get denser from left to right.]
+
+## Slide 17
+One visit to blibli.com · not logged in ● REC · tracking requests 00:00.4 Google Ads page_view · home 00:00.4 DoubleClick collect ×2 00:00.6 Blibli page_view · home 00:00.6 Blibli search-suggestion-keyword-view 00:00.6 Blibli view_promotion_general ×9 00:00.6 Blibli event-batch 00:00.6 Google Analytics page_view · home 00:00.7 Google Ads destination_homepage 00:00.7 Google Analytics destination_homepage 00:00.7 Google Ads conversion 00:00.7 Google Analytics button_impression 00:00.7 Google Ads view_item_list 00:00.7 Google Analytics view_promotion 00:00.7 Google Analytics view_item_list 00:00.7 AppsFlyer events 00:00.8 Blibli section_view 00:00.8 TikTok pixel 00:01.0 TikTok act 00:01.0 DoubleClick ad ping 00:01.0 Google Ads collect 00:02.0 Forter events ×2 00:02.6 Blibli event-batch 00:06.3 Google Analytics view_item_list 00:06.3 Google Ads view_item_list 00:06.3 Google Analytics view_item_list 00:06.4 Blibli View Address 00:06.7 Google Analytics track_error 00:06.8 Google Ads view_item_list 00:10.8 TikTok inter 00:10.9 Blibli section_view 00:11.2 Google Analytics view_item_list 00:11.3 Google Ads view_item_list 00:33.6 Google Ads page_view · search 00:33.7 Google Analytics page_view · search 00:33.8 Blibli event-batch 00:34.2 TikTok act 00:34.4 Google Analytics view_promotion 00:35.2 Blibli experiment_viewed 00:35.5 Forter events 00:35.8 Blibli searchinternalkeywordview 00:36.1 Blibli bliklanimpression 00:36.1 Google Ads view_item_list 00:37.8 Blibli event-batch 00:57.0 Forter events 01:02.5 Blibli button_click ×2 01:04.7 Blibli bliklanclick 01:04.7 Blibli select_item_retail 01:04.8 Blibli searchinternalresultclick 01:05.2 Google Ads page_view · product 01:05.3 Google Analytics page_view · product 01:05.3 AppsFlyer events 01:05.5 TikTok pixel 01:06.2 Blibli view_item_retail 01:06.2 Google Ads view_item 01:06.5 Forter events 00:00.4 Google Ads page_view · home 00:00.4 DoubleClick collect ×2 00:00.6 Blibli page_view · home 00:00.6 Blibli search-suggestion-keyword-view 00:00.6 Blibli view_promotion_general ×9 00:00.6 Blibli event-batch 00:00.6 Google Analytics page_view · home 00:00.7 Google Ads destination_homepage 00:00.7 Google Analytics destination_homepage 00:00.7 Google Ads conversion 00:00.7 Google Analytics button_impression 00:00.7 Google Ads view_item_list 00:00.7 Google Analytics view_promotion 00:00.7 Google Analytics view_item_list 00:00.7 AppsFlyer events 00:00.8 Blibli section_view 00:00.8 TikTok pixel 00:01.0 TikTok act 00:01.0 DoubleClick ad ping 00:01.0 Google Ads collect 00:02.0 Forter events ×2 00:02.6 Blibli event-batch 00:06.3 Google Analytics view_item_list 00:06.3 Google Ads view_item_list 00:06.3 Google Analytics view_item_list 00:06.4 Blibli View Address 00:06.7 Google Analytics track_error 00:06.8 Google Ads view_item_list 00:10.8 TikTok inter 00:10.9 Blibli section_view 00:11.2 Google Analytics view_item_list 00:11.3 Google Ads view_item_list 00:33.6 Google Ads page_view · search 00:33.7 Google Analytics page_view · search 00:33.8 Blibli event-batch 00:34.2 TikTok act 00:34.4 Google Analytics view_promotion 00:35.2 Blibli experiment_viewed 00:35.5 Forter events 00:35.8 Blibli searchinternalkeywordview 00:36.1 Blibli bliklanimpression 00:36.1 Google Ads view_item_list 00:37.8 Blibli event-batch 00:57.0 Forter events 01:02.5 Blibli button_click ×2 01:04.7 Blibli bliklanclick 01:04.7 Blibli select_item_retail 01:04.8 Blibli searchinternalresultclick 01:05.2 Google Ads page_view · product 01:05.3 Google Analytics page_view · product 01:05.3 AppsFlyer events 01:05.5 TikTok pixel 01:06.2 Blibli view_item_retail 01:06.2 Google Ads view_item 01:06.5 Forter events
+
+## Slide 18
+First 60 seconds on blibli.com 167 tracking requests from one browser, sent to 5 companies. 114 of them went to Google. Source: Own capture in Chrome, 19 Dec 2026 · home page and one search, not logged in
+
+## Slide 19
+You don’t have to like a video. Watching it is enough.
+
+## Slide 20
+[Image: NYT via NZ Herald, Dec 2021] NYT via NZ Herald · Dec 2021
+
+## Slide 21
+Indonesia, 2025 229 million people online. Each of them leaves rows like these, all day. Source: APJII 2025, via detikInet, 6 Aug 2025
+
+## Slide 22
+What is all this tracking for?
+
+## Slide 23
+Use 1 · Make the product better [Illustration: A funnel as three shrinking bars, example numbers: 100 people saw the product, 12 clicked (88 left here), 2 paid (10 left here).]
+
+## Slide 24
+Use 2 · Sell ads 97.6% of Meta’s revenue in 2025 came from ads: $196 billion of $201 billion. Source: Meta full-year 2025 results, 28 Jan 2026
+
+## Slide 25
+“If you’re not paying for the product, you are the product.” Andrew Lewis (blue_beetle) on MetaFilter, 2010 · the idea goes back to a 1973 video about TV
+
+## Slide 26
+Part 2 / 5 Data pipeline
+
+## Slide 27
+[Illustration: How data storage grew, in six steps. Step 1 is paper. Limit: Hard to search. Easy to lose. Steps 2 to 6 are still hidden.]
+
+## Slide 28
+[Illustration: How data storage grew, in six steps. So far: paper. Now step 2: digital files. Limit: Files everywhere, one copy per person. Steps 3 to 6 are still hidden.]
+
+## Slide 29
+[Illustration: How data storage grew, in six steps. So far: paper, digital files. Now step 3: spreadsheet. Limit: Stops at 1,048,576 rows per sheet. One person edits at a time. Steps 4 to 6 are still hidden.]
+
+## Slide 30
+Excel, one sheet 1,048,576 rows: the most one sheet can hold. About 6,300 one-minute visits to Blibli would fill it. Source: Microsoft Excel specifications and limits · own Blibli capture (167 requests a minute)
+
+## Slide 31
+[Illustration: How data storage grew, in six steps. So far: paper, digital files, spreadsheet. Now step 4: database. Limit: One machine runs out of disk and power. Steps 5 and 6 are still hidden.]
+
+## Slide 32
+[Illustration: Schema first, then an index. Left: a customers table whose header row is the schema: customer_id INT, name TEXT, city TEXT, joined DATE, with three example rows and a note of 1,000,000 rows in all. Right: finding customer 742315 two ways. Without an index the database reads up to 1,000,000 rows, one by one. With an index, highlighted, it takes about 20 steps down a tree. Footer: like the index at the back of a book.]
+
+## Slide 33
+[Illustration: How data storage grew, in six steps. So far: paper, digital files, spreadsheet, database. Now step 5: database cluster. Limit: Big questions still take hours. Step 6 is still hidden.]
+
+## Slide 34
+[Illustration: How data storage grew, in six steps. So far: paper, digital files, spreadsheet, database, database cluster. Now step 6: parallel processing. Cost: Pay for every machine you use.]
+
+## Slide 35
+The bill $72,000 Cloud bill for the startup Milkie Way after about two hours of testing. Source: The Register, 10 Dec 2020
+
+## Slide 36
+Data infrastructure is expensive.
+
+## Slide 37
+[Illustration: Data pipeline from a tap to a number: sources (surveys, cashiers, apps) flow into 1 Collect, 2 Store, 3 Transform and 4 Use.]
+
+## Slide 38
+When the data is wrong $110 million Revenue Unity expected to lose in 2022 after its ad-targeting tool went wrong, partly from bad data sent by one large customer. Source: Unity Q1 2022 results remarks and SEC filing, 10 May 2022
+
+## Slide 39
+[Image: Game Developer, 11 May 2022] Game Developer · 11 May 2022
+
+## Slide 40
+Nothing crashed. The data was just wrong.
+
+## Slide 41
+Part 3 / 5 Data security
+
+## Slide 42
+August 2024 4.7 million civil servants’ records offered for sale on a hacker forum for $10,000. Source: detikFinance, CNN Indonesia, Kontan, Aug 2024
+
+## Slide 43
+[Image: TechCrunch, 2 May 2023] TechCrunch · 2 May 2023
+
+## Slide 44
+Part 4 / 5 AI
+
+## Slide 45
+[Illustration: AI changes three things. Who writes the code: before engineers, now anyone who can ask. What data gets in: before tables, now photos, voice, PDFs and chats. Who asks the questions: before people who know SQL, now anyone, in plain language.]
+
+## Slide 46
+“In a year, maybe less, anyone will write code as well as I do.” Boris Cherny, creator of Claude Code · paraphrased from the video description Hyperbolic AI · 22 Nov 2026
+
+## Slide 47
+[Illustration: Bar chart of pull requests opened by AI coding agents on public GitHub each month, from Jun 2025 (0.49M) to Nov 2026 (1.44M), peaking at 1.68M in Oct 2026.]
+
+## Slide 48
+GitHub, September 2026 40% of pull requests started with an AI agent’s first draft. In March it was 17%. Source: GitHub Octoverse, 28 Oct 2026
+
+## Slide 49
+[Image: Semafor, 24 Apr 2026] Semafor · 24 Apr 2026
+
+## Slide 50
+[Image: Dexerto, 11 Dec 2026] Dexerto · 11 Dec 2026
+
+## Slide 51
+Zero lines of code. Thousands of dollars in AI tokens. Source: Decrypt, 16 Dec 2026 · xQc on X
+
+## Slide 52
+Including code that deletes your database.
+
+## Slide 53
+[Image: Tom’s Hardware, 21 Jul 2025] Tom’s Hardware · 21 Jul 2025
+
+## Slide 54
+[Illustration: AI is one more user with access to your data. An access list drawn as four ID cards: analyst can read, app can read and write, new hire gets test data only, and and one more card, the AI agent, also gets test data only.]
+
+## Slide 55
+Demo · “total spend per customer, with their city” SELECT c.name, MAX(a.city) AS city, SUM(o.total) AS spend FROM customers c JOIN addresses a ON a.customer_id = c.id JOIN orders o ON o.customer_id = c.id GROUP BY c.name;
+
+## Slide 56
+[Illustration: Budi spent 200,000 but the query says 600,000. Budi has one order of 200,000 and three addresses. Joining orders to addresses gives three rows of 200,000, so the sum is 600,000. Each address copies the order once.]
+
+## Slide 57
+[Illustration: AI reads a photo of a handwritten hardware shop receipt with a total of 85.000 and turns it into a table row, but the row says 35,000: the 8 was read as a 3.]
+
+## Slide 58
+“How many active users did we have last month?”
+
+## Slide 59
+Active how? Jakarta time or Sydney time?
+
+## Slide 60
+[Image: The Guardian, 16 Feb 2024] The Guardian · 16 Feb 2024
+
+## Slide 61
+AI-ready data = clean data.
+
+## Slide 62
+[Image: TechRadar, 6 Mar 2024] TechRadar · 6 Mar 2024
+
+## Slide 63
+A year later, Klarna was hiring people again. Source: Entrepreneur, 9 May 2025
+
+## Slide 64
+Soon AI will do part of the thinking too.
+
+## Slide 65
+So focus on what matters.
+
+## Slide 66
+Part 5 / 5 Career
+
+## Slide 67
+[Illustration: Data jobs splitting over time. Then: report analyst, statistician, database admin. Later: BI developer, data analyst, data scientist, data engineer, data architect. Now: many narrower roles such as data product manager, product analyst, AI engineer, ML engineer, MLOps engineer, analytics engineer, data platform engineer, data quality engineer, data governance, privacy engineer, and more. A yellow path marks the speaker: statistician, data engineer, analytics engineer, and now data and ML engineer.]
+
+## Slide 68
+Fastest-growing jobs to 2032 10 of 15 are digital or data roles, according to the employers surveyed. Source: World Economic Forum, Future of Jobs Report 2027, 3 Dec 2026
+
+## Slide 69
+Indonesia, employers expect by 2032 +38% AI and machine learning specialists. Data entry clerks: down 22%. Source: World Economic Forum, Future of Jobs Report 2027, Indonesia profile
+
+## Slide 70
+Ages 22 to 25 · most AI-exposed jobs 19% below expected employment, data to June 2026. Experienced workers in the same jobs: no gap. Source: Stanford Digital Economy Lab, “Canaries in the Coal Mine?”, update Aug 2026
+
+## Slide 71
+Call center study 2 months New agents with AI worked as well as agents with 6+ months of experience without it. Source: Brynjolfsson, Li, Raymond, “Generative AI at Work”, Quarterly Journal of Economics 2025
+
+## Slide 72
+Where to start Critical thinking.
+
+## Slide 73
+[Illustration: Skills map in two columns. Left, learn enough to check AI's work: SQL and database design, Python, Git, web and API basics, data pipeline basics. Right, highlighted, where you add value: asking the right question, checking the numbers, writing clearly, working with people.]
+
+## Slide 74
+My last three jobs were never posted.
+
+## Slide 75
+[Illustration: Every one came from a person. Four rows, each an arrow from a person to a job: a former colleague from Bukalapak led to ZEALS, a junior from my campus led to Insight Timer, someone at my internal tech talk led to dibimbing, and a friend at LampungDev led to today's talk.]
+
+## Slide 76
+[Illustration: Do good work, and let people see it. A dark stage with one hard yellow spotlight on a small figure at a podium, and rows of audience heads in the foreground, watching.]
+
+## Slide 77
+[Illustration: Build something people actually use. A tilted browser window shows the dashboard of Nakama, an open-source AI agent platform by Ahmad Rosid from Metro, Lampung. On GitHub it has 889 stars, 162 forks and an MIT license, checked 19 December 2026.]
+
+## Slide 78
+Challenge [Illustration: Three steps, left to right. One: pick data you care about, a data file with a table. Two: analyze it, a bar chart with one bar circled. Three, highlighted: post it, three badges for GitHub, LinkedIn and Threads. Footer: write it in English, the market is global.]
+
+## Slide 79
+Take home 1Data is made by what people do. 2Bigger data needs bigger tools, and bigger bills. 3AI does more of the work. You choose what matters.
+
+## Slide 80
+Thank you. Questions → [Image: QR tukangdata.com] tukangdata.com Thosan Girisona · Seceng
+
+## Sources
+- [ATT popup · $10 billion](https://www.cnbc.com/2022/02/02/facebook-says-apple-ios-privacy-change-will-cost-10-billion-this-year.html): CNBC, 2 Feb 2022 · MacRumors, 3 Feb 2022 (estimate by Meta’s CFO)
+- [Economic Census 2026](https://finance.detik.com/foto-bisnis/d-8544088/pendataan-sensus-ekonomi-2026-resmi-bergulir-di-seluruh-indonesia): detikFinance, 24 Jun 2026 · CNN Indonesia, 18 Jun 2026 · CNBC Indonesia, 17 Jun 2026
+- [Indomaret 24,000+ stores](https://www.fortuneidn.com/business/dnet-koperasi-desa-merah-putih-belum-berdampak-ke-bisnis-indomaret-00-4pj81-57kjnn): DNET disclosure via Fortune IDN, 5 Jun 2026 · Databoks, Sep 2026
+- Blibli capture: Own capture in Chrome, 19 Dec 2026: home page, one search, one product, not logged in; Resource Timing, scripts excluded
+- [TikTok watch time](https://nzherald.co.nz/business/how-tiktok-reads-your-mind/KARWQK6ZOGITZACXNAWRGH2ETU): Ben Smith, “How TikTok Reads Your Mind”, NYT, Dec 2021 (NZ Herald)
+- [229 million internet users](https://inet.detik.com/telecommunication/d-8047759/survei-apjii-pengguna-internet-indonesia-2025-tembus-229-juta-jiwa): APJII 2025 via detikInet, 6 Aug 2025
+- [Meta ad revenue](https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx): Meta full-year 2025 results, 28 Jan 2026
+- [You are the product](https://quoteinvestigator.com/2017/07/16/product/): Andrew Lewis (blue_beetle), MetaFilter, 26 Aug 2010 · Quote Investigator
+- [Excel limit](https://support.microsoft.com/en-us/office/excel-specifications-and-limits-1672b34d-7043-467e-8e27-269d656771c3): Microsoft, Excel specifications and limits: 1,048,576 rows per sheet
+- [$72,000 cloud bill](https://www.theregister.com/2020/12/10/google_cloud_over_run/): The Register, 10 Dec 2020
+- [Unity $110 million](https://s205.q4cdn.com/200788659/files/doc_events/2022/05/Q1-2022-Prepared-Remarks.pdf): Unity Q1 2022 remarks and SEC filing, 10 May 2022 · Game Developer, 11 May 2022
+- [BKN civil-servant data](https://finance.detik.com/berita-ekonomi-bisnis/d-7484912/geger-data-4-7-juta-asn-bocor-dan-dijual-rp-159-juta): detikFinance, 12 Aug 2024 · CNN Indonesia · Kontan
+- [Samsung](https://techcrunch.com/2023/05/02/samsung-bans-use-of-generative-ai-tools-like-chatgpt-after-april-internal-data-leak/): TechCrunch, 2 May 2023 · The Register, 2 May 2023
+- [Boris Cherny](https://www.youtube.com/shorts/qEkC_oE_SoQ): Hyperbolic AI (YouTube Shorts), 22 Nov 2026 · Computer History Museum interview
+- [Replit](https://www.theregister.com/2025/07/21/replit_saastr_vibe_coding_incident): Tom’s Hardware, 21 Jul 2025
+- [Air Canada](https://www.theguardian.com/world/2024/feb/16/air-canada-chatbot-lawsuit): The Guardian, 16 Feb 2024 · CBS News, 19 Feb 2024
+- [Klarna](https://www.entrepreneur.com/business-news/klarna-ceo-reverses-course-by-hiring-more-humans-not-ai/491396): TechRadar, 6 Mar 2024 · Entrepreneur, 9 May 2025
+- [AI agent pull requests](https://github.com/aavetis/PRarena): PRarena (github.com/aavetis/PRarena), 18 Dec 2026 · GitHub Octoverse, 28 Oct 2026
+- [Google 75% of new code](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-next-2026-sundar-pichai/): Google blog, 22 Apr 2026 · Semafor, 24 Apr 2026
+- [xQc](https://www.dexerto.com/twitch/xqc-is-building-a-roblox-game-with-claude-and-his-ai-workers-already-took-a-break-to-play-it-3436077/): Dexerto, 11 Dec 2026 · Decrypt, 16 Dec 2026 · xQc on X
+- [Young workers and AI](https://digitaleconomy.stanford.edu/news/canariesaug26/): Stanford Digital Economy Lab, Aug 2025 and Aug 2026 update · CNBC, 28 Aug 2025
+- [Nakama](https://github.com/ahmadrosid/nakama): github.com/ahmadrosid/nakama, checked 19 Dec 2026 · ahmadrosid.com/blog/introducing-nakama, 17 Jun 2026
+- [Fastest-growing jobs](https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf): World Economic Forum, Future of Jobs Report 2027, 3 Dec 2026 (global and Indonesia profile)
+- [Novices gain most](https://doi.org/10.1093/qje/qjae044): Brynjolfsson, Li, Raymond, QJE 2025 · MIT Sloan, 26 Jun 2023

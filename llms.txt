@@ -1,0 +1,50 @@
+# You Are the Dataset
+
+> Slides from a 60-minute talk by Thosan Girisona (Seceng), Data & ML Engineer at Insight Timer and member of LampungDev, given on 22 December 2026 at Festival & Expo Sains Data Nasional 2026, Theater FST, UIN Raden Intan Lampung, Indonesia. Slides are in English; the talk was given in Indonesian. Argument: data is born from what people do, it costs money to store and process, it must be protected, AI now does more of the work, and people starting a data career should focus on what matters.
+
+Key points, each sourced on the slides:
+
+- Three ways data is born: censuses and surveys (Indonesia's Economic Census 2026 sent about 251,000 BPS officers door to door, 15 June to 31 August 2026), transactions (Indomaret had more than 24,000 stores at the end of 2025), and tracking.
+- One visit to blibli.com, not logged in, captured by the speaker in Chrome on 19 December 2026: 167 tracking requests in the first 60 seconds, sent to 5 companies; 114 of them went to Google (Analytics, Ads, DoubleClick). This is a lower bound for the web version only.
+- Tracking is used to improve products (funnels) and to sell ads: 97.6% of Meta's 2025 revenue ($196 billion of $201 billion) came from ads. Meta expected Apple's tracking prompt to cost it about $10 billion in 2022.
+- Data storage grew from paper, to digital files, spreadsheets (an Excel sheet holds at most 1,048,576 rows), databases, database clusters and parallel processing. Each step costs more; a startup's cloud bill reached about $72,000 in two hours of testing (2020). Wrong data costs more: Unity expected to lose about $110 million of 2022 revenue after its ad-targeting tool went wrong, partly from bad data.
+- Data security: about 4.7 million Indonesian civil-servant records were offered for sale in August 2024 (seller's claim); Samsung banned generative AI tools after internal code was pasted into ChatGPT (May 2023).
+- AI: pull requests opened by AI coding agents on public GitHub grew from about 0.49 million a month (June 2025) to 1.68 million (October 2026); GitHub says more than 40% of pull requests in September 2026 started from an AI agent's draft; Google says 75% of its new code is AI-generated and approved by engineers (April 2026, company claim). Risks shown: an AI agent deleting a production database (Replit, July 2025), a join that triples a total without any error, guessed metric definitions, and Air Canada being held liable for its chatbot (February 2024).
+- Careers: data roles keep splitting into more specific jobs; the World Economic Forum's Future of Jobs Report 2027 lists 10 digital or data roles among the 15 fastest-growing to 2032, and in Indonesia expects AI and machine learning specialists to grow 38% and data entry clerks to shrink 22%. Early-career workers in AI-exposed jobs are 19% below expected employment in US data (Stanford, August 2026), while new workers with AI caught up with experienced ones in two months in a call-center study. Advice: practice critical thinking, build things people use, and let people see your work.
+
+## Slides
+
+- [Slides (reveal.js)](https://thosangs.github.io/uinril-2026/): 81 slides, one point per slide. Use the arrow keys; Esc shows an overview.
+- [Full slide text](https://thosangs.github.io/uinril-2026/llms-full.txt): the text of every slide, with descriptions of each illustration and the source list.
+
+## Speaker
+
+- [Thosan Girisona · tukangdata.com](https://tukangdata.com)
+- [GitHub: thosangs](https://github.com/thosangs)
+
+## Sources
+
+- [ATT popup · $10 billion](https://www.cnbc.com/2022/02/02/facebook-says-apple-ios-privacy-change-will-cost-10-billion-this-year.html): CNBC, 2 Feb 2022 · MacRumors, 3 Feb 2022 (estimate by Meta’s CFO)
+- [Economic Census 2026](https://finance.detik.com/foto-bisnis/d-8544088/pendataan-sensus-ekonomi-2026-resmi-bergulir-di-seluruh-indonesia): detikFinance, 24 Jun 2026 · CNN Indonesia, 18 Jun 2026 · CNBC Indonesia, 17 Jun 2026
+- [Indomaret 24,000+ stores](https://www.fortuneidn.com/business/dnet-koperasi-desa-merah-putih-belum-berdampak-ke-bisnis-indomaret-00-4pj81-57kjnn): DNET disclosure via Fortune IDN, 5 Jun 2026 · Databoks, Sep 2026
+- Blibli capture: Own capture in Chrome, 19 Dec 2026: home page, one search, one product, not logged in; Resource Timing, scripts excluded
+- [TikTok watch time](https://nzherald.co.nz/business/how-tiktok-reads-your-mind/KARWQK6ZOGITZACXNAWRGH2ETU): Ben Smith, “How TikTok Reads Your Mind”, NYT, Dec 2021 (NZ Herald)
+- [229 million internet users](https://inet.detik.com/telecommunication/d-8047759/survei-apjii-pengguna-internet-indonesia-2025-tembus-229-juta-jiwa): APJII 2025 via detikInet, 6 Aug 2025
+- [Meta ad revenue](https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx): Meta full-year 2025 results, 28 Jan 2026
+- [You are the product](https://quoteinvestigator.com/2017/07/16/product/): Andrew Lewis (blue_beetle), MetaFilter, 26 Aug 2010 · Quote Investigator
+- [Excel limit](https://support.microsoft.com/en-us/office/excel-specifications-and-limits-1672b34d-7043-467e-8e27-269d656771c3): Microsoft, Excel specifications and limits: 1,048,576 rows per sheet
+- [$72,000 cloud bill](https://www.theregister.com/2020/12/10/google_cloud_over_run/): The Register, 10 Dec 2020
+- [Unity $110 million](https://s205.q4cdn.com/200788659/files/doc_events/2022/05/Q1-2022-Prepared-Remarks.pdf): Unity Q1 2022 remarks and SEC filing, 10 May 2022 · Game Developer, 11 May 2022
+- [BKN civil-servant data](https://finance.detik.com/berita-ekonomi-bisnis/d-7484912/geger-data-4-7-juta-asn-bocor-dan-dijual-rp-159-juta): detikFinance, 12 Aug 2024 · CNN Indonesia · Kontan
+- [Samsung](https://techcrunch.com/2023/05/02/samsung-bans-use-of-generative-ai-tools-like-chatgpt-after-april-internal-data-leak/): TechCrunch, 2 May 2023 · The Register, 2 May 2023
+- [Boris Cherny](https://www.youtube.com/shorts/qEkC_oE_SoQ): Hyperbolic AI (YouTube Shorts), 22 Nov 2026 · Computer History Museum interview
+- [Replit](https://www.theregister.com/2025/07/21/replit_saastr_vibe_coding_incident): Tom’s Hardware, 21 Jul 2025
+- [Air Canada](https://www.theguardian.com/world/2024/feb/16/air-canada-chatbot-lawsuit): The Guardian, 16 Feb 2024 · CBS News, 19 Feb 2024
+- [Klarna](https://www.entrepreneur.com/business-news/klarna-ceo-reverses-course-by-hiring-more-humans-not-ai/491396): TechRadar, 6 Mar 2024 · Entrepreneur, 9 May 2025
+- [AI agent pull requests](https://github.com/aavetis/PRarena): PRarena (github.com/aavetis/PRarena), 18 Dec 2026 · GitHub Octoverse, 28 Oct 2026
+- [Google 75% of new code](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-next-2026-sundar-pichai/): Google blog, 22 Apr 2026 · Semafor, 24 Apr 2026
+- [xQc](https://www.dexerto.com/twitch/xqc-is-building-a-roblox-game-with-claude-and-his-ai-workers-already-took-a-break-to-play-it-3436077/): Dexerto, 11 Dec 2026 · Decrypt, 16 Dec 2026 · xQc on X
+- [Young workers and AI](https://digitaleconomy.stanford.edu/news/canariesaug26/): Stanford Digital Economy Lab, Aug 2025 and Aug 2026 update · CNBC, 28 Aug 2025
+- [Nakama](https://github.com/ahmadrosid/nakama): github.com/ahmadrosid/nakama, checked 19 Dec 2026 · ahmadrosid.com/blog/introducing-nakama, 17 Jun 2026
+- [Fastest-growing jobs](https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf): World Economic Forum, Future of Jobs Report 2027, 3 Dec 2026 (global and Indonesia profile)
+- [Novices gain most](https://doi.org/10.1093/qje/qjae044): Brynjolfsson, Li, Raymond, QJE 2025 · MIT Sloan, 26 Jun 2023

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://thosangs.github.io/uinril-2026/sitemap.xml
