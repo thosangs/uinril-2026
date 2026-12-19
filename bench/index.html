@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>pandas vs DuckDB on one laptop · You Are the Dataset</title>
+<meta name="description" content="The benchmark from the talk You Are the Dataset: the same question on 20 million rows, pandas 7.8 s vs DuckDB 1.2 s on one laptop. Script and raw results.">
+<link rel="canonical" href="https://thosangs.github.io/uinril-2026/bench/">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<style>
+  body { margin: 0; background: #0E0F11; color: #F2EFE6; font: 17px/1.6 ui-monospace, SFMono-Regular, Menlo, monospace; }
+  main { max-width: 860px; margin: 0 auto; padding: 48px 24px 80px; }
+  h1 { font: 900 44px/1.05 system-ui, sans-serif; text-transform: uppercase; margin: 0 0 8px; }
+  h1 span, b { color: #FFBE07; }
+  h2 { font: 800 22px/1.2 system-ui, sans-serif; text-transform: uppercase; margin: 40px 0 10px; }
+  a { color: #FFBE07; }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #3a3d44; }
+  td.r, th.r { text-align: right; }
+  pre { background: #000; border: 2px solid #F2EFE6; padding: 14px; overflow-x: auto; white-space: pre; }
+  .mut { color: #8C9096; }
+</style>
+</head>
+<body>
+<main>
+<p class="mut"><a href="../">← back to the slides</a></p>
+<h1>pandas vs DuckDB<br><span>on one laptop</span></h1>
+<p class="mut">From the talk “You Are the Dataset” by Thosan Girisona, 22 December 2026.</p>
+
+<h2>The question</h2>
+<p>From 20,000,000 rows of synthetic tracking events in one CSV file (856 MB), count the events and the unique users per day and per event type. Both tools read the same file and return the same 240 rows.</p>
+
+<h2>Result</h2>
+<table>
+<tr><th>Tool</th><th class="r">Time (median of 3)</th><th class="r">Peak memory</th></tr>
+<tr><td>pandas 3.1.2</td><td class="r">7.8 s</td><td class="r">2.4 GB</td></tr>
+<tr><td><b>DuckDB 2.0.1</b></td><td class="r"><b>1.2 s</b></td><td class="r">1.5 GB</td></tr>
+</table>
+<p>DuckDB was 6.6× faster here. Both gave the same result (checksum 39187901). In one extra timed run, pandas used 1.0× its clock time in CPU (about one core busy), while DuckDB used 5.6× (the work spread across cores).</p>
+<p class="mut">Machine: Apple M2, 8 cores, 16 GB RAM, Python 3.12.0. Run on 2026-12-19. Default settings for both tools. Each run is a fresh process; time counts everything from reading the CSV to the final table. Your numbers will differ on other machines.</p>
+
+<h2>Run it yourself</h2>
+<p>Needs <a href="https://docs.astral.sh/uv/">uv</a>. The first command writes the CSV (about 860 MB).</p>
+<pre>curl -O https://thosangs.github.io/uinril-2026/bench/bench.py
+mkdir -p data
+uv run --no-project --with pandas --with duckdb python bench.py all data 20000000 3 results.json</pre>
+<p>Files: <a href="bench.py">bench.py</a> · <a href="results.json">results.json</a></p>
+</main>
+</body>
+</html>

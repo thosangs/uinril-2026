@@ -64,7 +64,7 @@ html, body { background: var(--ink); }
 .num .line { font-size: 46px; line-height: 1.25; margin-top: 34px; max-width: 1400px; }
 
 /* foto: satu screenshot besar */
-.shot { position: absolute; left: 160px; top: 64px; width: 1600px; height: 880px; border: 6px solid var(--paper); background: #fff; box-shadow: 18px 18px 0 var(--kuning); overflow: hidden; }
+.shot { position: absolute; left: 150px; top: 64px; width: 1520px; height: 836px; border: 6px solid var(--paper); background: #fff; box-shadow: 18px 18px 0 var(--kuning); overflow: hidden; }
 .light .shot { border-color: var(--ink); }
 .shot img { width: 100%; height: 100%; display: block; margin: 0; max-width: none; max-height: none; object-fit: cover; object-position: 50% var(--y, 0%); transform: scale(var(--z, 1)); transform-origin: var(--o, 50% 0%); }
 .shot.strip { top: 0; bottom: 0; margin: auto 0; height: fit-content; }
@@ -73,10 +73,10 @@ html, body { background: var(--ink); }
 .shot.tall img { object-fit: contain; transform: none; }
 .cap { position: absolute; left: 130px; bottom: 58px; background: var(--ink); color: var(--paper); border: 4px solid var(--paper); font-family: 'JBM'; font-weight: 700; font-size: 24px; letter-spacing: .06em; text-transform: uppercase; padding: 10px 18px; }
 .cap b { color: var(--kuning); }
-.hl.with-side { right: 900px; }
-.shot.side { left: auto; right: 160px; top: 0; bottom: 0; margin: auto 0; width: 700px; height: 744px; background: #000; }
+.hl.with-side { right: 960px; }
+.shot.side { left: auto; right: 230px; top: 0; bottom: 0; margin: auto 0; width: 700px; height: 744px; background: #000; }
 .shot.side img { object-fit: cover; object-position: 50% 0; transform: none; }
-.cap.side-cap { left: auto; right: 160px; white-space: nowrap; }
+.cap.side-cap { left: auto; right: 230px; white-space: nowrap; }
 .tall-cap { left: 50%; transform: translateX(-50%); white-space: nowrap; }
 
 /* infinite scroll 1: dinding berita di slide judul */
@@ -131,7 +131,7 @@ html, body { background: var(--ink); }
 .end .hl { right: 760px; }
 
 /* daftar sumber */
-.srcs { position: absolute; left: 120px; right: 120px; top: 170px; columns: 2; column-gap: 70px; font-family: 'JBM'; font-size: 19px; line-height: 1.4; }
+.srcs { position: absolute; left: 120px; right: 120px; top: 228px; columns: 2; column-gap: 70px; font-family: 'JBM'; font-size: 19px; line-height: 1.4; }
 .srcs p { margin: 0 0 12px; break-inside: avoid; }
 .srcs b { color: var(--merah); font-weight: 700; }
 .srcs-k { position: absolute; left: 120px; top: 90px; }
@@ -139,3 +139,7 @@ html, body { background: var(--ink); }
 /* print / PDF: tanpa gerak, ukuran halaman tetap */
 html.reveal-print *, html.print-pdf * { animation: none !important; transition: none !important; }
 html.print-pdf .reveal .slides .pdf-page > section { width: 1920px !important; height: 1080px !important; top: 0 !important; left: 0 !important; }
+
+/* QR to the published slides, top right of every slide */
+.reveal .qr-corner { position: absolute; top: 34px; right: 34px; z-index: 60; display: block; padding: 10px; background: #fff; line-height: 0; }
+.reveal .qr-corner img { display: block; width: 145px; height: 145px; margin: 0; }

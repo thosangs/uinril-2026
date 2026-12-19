@@ -1,0 +1,53 @@
+{
+ "pandas": {
+  "version": "3.1.2",
+  "sec_median": 7.805,
+  "sec_all": [
+   8.633,
+   7.805,
+   7.553
+  ],
+  "peak_mb_median": 2432,
+  "groups": 240,
+  "events_total": 20000000,
+  "checksum": 39187901
+ },
+ "duckdb": {
+  "version": "2.0.1",
+  "sec_median": 1.183,
+  "sec_all": [
+   1.183,
+   1.11,
+   1.32
+  ],
+  "peak_mb_median": 1579,
+  "groups": 240,
+  "events_total": 20000000,
+  "checksum": 39187901
+ },
+ "same_result": true,
+ "rows": 20000000,
+ "csv_bytes": 855861701,
+ "runs": 3,
+ "machine": {
+  "cpu": "Apple M2",
+  "cores": "8",
+  "ram_gb": 16,
+  "os": "macOS-27.2.1-arm64-arm-64bit",
+  "python": "3.12.0"
+ },
+ "date": "2026-12-19",
+ "cpu_check": {
+  "note": "one extra run each under /usr/bin/time -p",
+  "pandas": {
+   "real": 8.08,
+   "user": 7.02,
+   "sys": 0.8
+  },
+  "duckdb": {
+   "real": 1.26,
+   "user": 6.6,
+   "sys": 0.4
+  }
+ }
+}

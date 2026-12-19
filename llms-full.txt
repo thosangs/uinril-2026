@@ -6,244 +6,262 @@ Slides: https://thosangs.github.io/uinril-2026/
 Speaker: Thosan Girisona (Seceng), https://tukangdata.com
 
 ## Slide 1
-Praktisi Mengajar · Festival & Expo Sains Data Nasional 2026 You are the dataset. Thosan Girisona (Seceng) · Data & ML Engineer, Insight Timer · LampungDev 167 tracking requests in one minute, and where your data goes next UIN Raden Intan Lampung · Tuesday, 22 December 2026
+Praktisi Mengajar · Festival & Expo Sains Data Nasional 2026 You are the dataset. Thosan Girisona (Seceng) · Data & ML Engineer, Insight Timer · LampungDev 167 tracking requests in one minute, and where your data goes next UIN Raden Intan Lampung · Tuesday, 22 December 2026 [Image: QR code to these slides]
 
 ## Slide 2
-Allow “App” to track your activity across other companies’ apps and websites? Your data will be used to deliver personalized ads to you. Ask App Not to Track Allow
+Allow “App” to track your activity across other companies’ apps and websites? Your data will be used to deliver personalized ads to you. Ask App Not to Track Allow [Image: QR code to these slides]
 
 ## Slide 3
-$10 billion What Meta expected to lose in 2022 because of that one popup. Source: CNBC, 2 Feb 2022 (estimate by Meta’s CFO)
+$10 billion What Meta expected to lose in 2022 because of that one popup. Source: CNBC, 2 Feb 2022 (estimate by Meta’s CFO) [Image: QR code to these slides]
 
 ## Slide 4
-[Image: MacRumors, 3 Feb 2022] MacRumors · 3 Feb 2022
+[Image: MacRumors, 3 Feb 2022] MacRumors · 3 Feb 2022 [Image: QR code to these slides]
 
 ## Slide 5
-The users stayed. The data left.
+The users stayed. The data left. [Image: QR code to these slides]
 
 ## Slide 6
-So where does data come from?
+So where does data come from? [Image: QR code to these slides]
 
 ## Slide 7
-Who am I [Illustration: Photo of the speaker giving a talk, next to his career path as five logos joined by arrows: BPS, Bukalapak, eFishery, ZEALS and Insight Timer, the current one highlighted. Below, a parallel track: mentoring at dibimbing, starting during eFishery and still running today.]
+Who am I [Illustration: Photo of the speaker giving a talk, next to his career path as five logos joined by arrows: BPS, Bukalapak, eFishery, ZEALS and Insight Timer, the current one highlighted. Below, a parallel track: mentoring at dibimbing, starting during eFishery and still running today.] [Image: QR code to these slides]
 
 ## Slide 8
-Part 1 / 5 Data
+Part 1 / 5 Data [Image: QR code to these slides]
 
 ## Slide 9
-[Illustration: Three ways data is born. First: census and surveys, someone asks you, once every 10 years. Transactions and tracking are still hidden.]
+[Illustration: Three ways data is born. First: census and surveys, someone asks you, once every 10 years. Transactions and tracking are still hidden.] [Image: QR code to these slides]
 
 ## Slide 10
-[Image: detikFinance, 24 Jun 2026] detikFinance · 24 Jun 2026
+[Image: detikFinance, 24 Jun 2026] detikFinance · 24 Jun 2026 [Image: QR code to these slides]
 
 ## Slide 11
-Economic Census 2026 251,000 officers went door to door, 15 June to 31 August 2026. BPS does this once every 10 years. Source: BPS via detikFinance and CNN Indonesia, Jun 2026
+Economic Census 2026 251,000 officers went door to door, 15 June to 31 August 2026. BPS does this once every 10 years. Source: BPS via detikFinance and CNN Indonesia, Jun 2026 [Image: QR code to these slides]
 
 ## Slide 12
-[Illustration: Three ways data is born. Second: transactions, the cashier records it on every purchase. Census came before; tracking is still hidden.]
+[Illustration: Three ways data is born. Second: transactions, the cashier records it on every purchase. Census came before; tracking is still hidden.] [Image: QR code to these slides]
 
 ## Slide 13
-[Image: Fortune IDN, 5 Jun 2026] Fortune IDN · 5 Jun 2026
+[Image: Fortune IDN, 5 Jun 2026] Fortune IDN · 5 Jun 2026 [Image: QR code to these slides]
 
 ## Slide 14
-Indomaret, end of 2025 24,000+ stores. Every purchase at every till becomes rows in a database. Source: DNET disclosure via Fortune IDN, Jun 2026 · Databoks, Sep 2026
+Indomaret, end of 2025 24,000+ stores. Every purchase at every till becomes rows in a database. Source: DNET disclosure via Fortune IDN, Jun 2026 · Databoks, Sep 2026 [Image: QR code to these slides]
 
 ## Slide 15
-[Illustration: A database table called sales with four rows (time, store, item, qty, price) for instant noodles, bottled tea, bread and mineral water, and next to it the paper receipt printed from those same rows, line for line. Example data.]
+[Illustration: A database table called sales with four rows (time, store, item, qty, price) for instant noodles, bottled tea, bread and mineral water, and next to it the paper receipt printed from those same rows, line for line. Example data.] [Image: QR code to these slides]
 
 ## Slide 16
-[Illustration: Three ways data is born: census and surveys once every 10 years, transactions on every purchase, and now tracking, where the app records every tap, every second. The marks along the bottom get denser from left to right.]
+[Illustration: Three ways data is born: census and surveys once every 10 years, transactions on every purchase, and now tracking, where the app records every tap, every second. The marks along the bottom get denser from left to right.] [Image: QR code to these slides]
 
 ## Slide 17
-One visit to blibli.com · not logged in ● REC · tracking requests 00:00.4 Google Ads page_view · home 00:00.4 DoubleClick collect ×2 00:00.6 Blibli page_view · home 00:00.6 Blibli search-suggestion-keyword-view 00:00.6 Blibli view_promotion_general ×9 00:00.6 Blibli event-batch 00:00.6 Google Analytics page_view · home 00:00.7 Google Ads destination_homepage 00:00.7 Google Analytics destination_homepage 00:00.7 Google Ads conversion 00:00.7 Google Analytics button_impression 00:00.7 Google Ads view_item_list 00:00.7 Google Analytics view_promotion 00:00.7 Google Analytics view_item_list 00:00.7 AppsFlyer events 00:00.8 Blibli section_view 00:00.8 TikTok pixel 00:01.0 TikTok act 00:01.0 DoubleClick ad ping 00:01.0 Google Ads collect 00:02.0 Forter events ×2 00:02.6 Blibli event-batch 00:06.3 Google Analytics view_item_list 00:06.3 Google Ads view_item_list 00:06.3 Google Analytics view_item_list 00:06.4 Blibli View Address 00:06.7 Google Analytics track_error 00:06.8 Google Ads view_item_list 00:10.8 TikTok inter 00:10.9 Blibli section_view 00:11.2 Google Analytics view_item_list 00:11.3 Google Ads view_item_list 00:33.6 Google Ads page_view · search 00:33.7 Google Analytics page_view · search 00:33.8 Blibli event-batch 00:34.2 TikTok act 00:34.4 Google Analytics view_promotion 00:35.2 Blibli experiment_viewed 00:35.5 Forter events 00:35.8 Blibli searchinternalkeywordview 00:36.1 Blibli bliklanimpression 00:36.1 Google Ads view_item_list 00:37.8 Blibli event-batch 00:57.0 Forter events 01:02.5 Blibli button_click ×2 01:04.7 Blibli bliklanclick 01:04.7 Blibli select_item_retail 01:04.8 Blibli searchinternalresultclick 01:05.2 Google Ads page_view · product 01:05.3 Google Analytics page_view · product 01:05.3 AppsFlyer events 01:05.5 TikTok pixel 01:06.2 Blibli view_item_retail 01:06.2 Google Ads view_item 01:06.5 Forter events 00:00.4 Google Ads page_view · home 00:00.4 DoubleClick collect ×2 00:00.6 Blibli page_view · home 00:00.6 Blibli search-suggestion-keyword-view 00:00.6 Blibli view_promotion_general ×9 00:00.6 Blibli event-batch 00:00.6 Google Analytics page_view · home 00:00.7 Google Ads destination_homepage 00:00.7 Google Analytics destination_homepage 00:00.7 Google Ads conversion 00:00.7 Google Analytics button_impression 00:00.7 Google Ads view_item_list 00:00.7 Google Analytics view_promotion 00:00.7 Google Analytics view_item_list 00:00.7 AppsFlyer events 00:00.8 Blibli section_view 00:00.8 TikTok pixel 00:01.0 TikTok act 00:01.0 DoubleClick ad ping 00:01.0 Google Ads collect 00:02.0 Forter events ×2 00:02.6 Blibli event-batch 00:06.3 Google Analytics view_item_list 00:06.3 Google Ads view_item_list 00:06.3 Google Analytics view_item_list 00:06.4 Blibli View Address 00:06.7 Google Analytics track_error 00:06.8 Google Ads view_item_list 00:10.8 TikTok inter 00:10.9 Blibli section_view 00:11.2 Google Analytics view_item_list 00:11.3 Google Ads view_item_list 00:33.6 Google Ads page_view · search 00:33.7 Google Analytics page_view · search 00:33.8 Blibli event-batch 00:34.2 TikTok act 00:34.4 Google Analytics view_promotion 00:35.2 Blibli experiment_viewed 00:35.5 Forter events 00:35.8 Blibli searchinternalkeywordview 00:36.1 Blibli bliklanimpression 00:36.1 Google Ads view_item_list 00:37.8 Blibli event-batch 00:57.0 Forter events 01:02.5 Blibli button_click ×2 01:04.7 Blibli bliklanclick 01:04.7 Blibli select_item_retail 01:04.8 Blibli searchinternalresultclick 01:05.2 Google Ads page_view · product 01:05.3 Google Analytics page_view · product 01:05.3 AppsFlyer events 01:05.5 TikTok pixel 01:06.2 Blibli view_item_retail 01:06.2 Google Ads view_item 01:06.5 Forter events
+One visit to blibli.com · not logged in ● REC · tracking requests 00:00.4 Google Ads page_view · home 00:00.4 DoubleClick collect ×2 00:00.6 Blibli page_view · home 00:00.6 Blibli search-suggestion-keyword-view 00:00.6 Blibli view_promotion_general ×9 00:00.6 Blibli event-batch 00:00.6 Google Analytics page_view · home 00:00.7 Google Ads destination_homepage 00:00.7 Google Analytics destination_homepage 00:00.7 Google Ads conversion 00:00.7 Google Analytics button_impression 00:00.7 Google Ads view_item_list 00:00.7 Google Analytics view_promotion 00:00.7 Google Analytics view_item_list 00:00.7 AppsFlyer events 00:00.8 Blibli section_view 00:00.8 TikTok pixel 00:01.0 TikTok act 00:01.0 DoubleClick ad ping 00:01.0 Google Ads collect 00:02.0 Forter events ×2 00:02.6 Blibli event-batch 00:06.3 Google Analytics view_item_list 00:06.3 Google Ads view_item_list 00:06.3 Google Analytics view_item_list 00:06.4 Blibli View Address 00:06.7 Google Analytics track_error 00:06.8 Google Ads view_item_list 00:10.8 TikTok inter 00:10.9 Blibli section_view 00:11.2 Google Analytics view_item_list 00:11.3 Google Ads view_item_list 00:33.6 Google Ads page_view · search 00:33.7 Google Analytics page_view · search 00:33.8 Blibli event-batch 00:34.2 TikTok act 00:34.4 Google Analytics view_promotion 00:35.2 Blibli experiment_viewed 00:35.5 Forter events 00:35.8 Blibli searchinternalkeywordview 00:36.1 Blibli bliklanimpression 00:36.1 Google Ads view_item_list 00:37.8 Blibli event-batch 00:57.0 Forter events 01:02.5 Blibli button_click ×2 01:04.7 Blibli bliklanclick 01:04.7 Blibli select_item_retail 01:04.8 Blibli searchinternalresultclick 01:05.2 Google Ads page_view · product 01:05.3 Google Analytics page_view · product 01:05.3 AppsFlyer events 01:05.5 TikTok pixel 01:06.2 Blibli view_item_retail 01:06.2 Google Ads view_item 01:06.5 Forter events 00:00.4 Google Ads page_view · home 00:00.4 DoubleClick collect ×2 00:00.6 Blibli page_view · home 00:00.6 Blibli search-suggestion-keyword-view 00:00.6 Blibli view_promotion_general ×9 00:00.6 Blibli event-batch 00:00.6 Google Analytics page_view · home 00:00.7 Google Ads destination_homepage 00:00.7 Google Analytics destination_homepage 00:00.7 Google Ads conversion 00:00.7 Google Analytics button_impression 00:00.7 Google Ads view_item_list 00:00.7 Google Analytics view_promotion 00:00.7 Google Analytics view_item_list 00:00.7 AppsFlyer events 00:00.8 Blibli section_view 00:00.8 TikTok pixel 00:01.0 TikTok act 00:01.0 DoubleClick ad ping 00:01.0 Google Ads collect 00:02.0 Forter events ×2 00:02.6 Blibli event-batch 00:06.3 Google Analytics view_item_list 00:06.3 Google Ads view_item_list 00:06.3 Google Analytics view_item_list 00:06.4 Blibli View Address 00:06.7 Google Analytics track_error 00:06.8 Google Ads view_item_list 00:10.8 TikTok inter 00:10.9 Blibli section_view 00:11.2 Google Analytics view_item_list 00:11.3 Google Ads view_item_list 00:33.6 Google Ads page_view · search 00:33.7 Google Analytics page_view · search 00:33.8 Blibli event-batch 00:34.2 TikTok act 00:34.4 Google Analytics view_promotion 00:35.2 Blibli experiment_viewed 00:35.5 Forter events 00:35.8 Blibli searchinternalkeywordview 00:36.1 Blibli bliklanimpression 00:36.1 Google Ads view_item_list 00:37.8 Blibli event-batch 00:57.0 Forter events 01:02.5 Blibli button_click ×2 01:04.7 Blibli bliklanclick 01:04.7 Blibli select_item_retail 01:04.8 Blibli searchinternalresultclick 01:05.2 Google Ads page_view · product 01:05.3 Google Analytics page_view · product 01:05.3 AppsFlyer events 01:05.5 TikTok pixel 01:06.2 Blibli view_item_retail 01:06.2 Google Ads view_item 01:06.5 Forter events [Image: QR code to these slides]
 
 ## Slide 18
-First 60 seconds on blibli.com 167 tracking requests from one browser, sent to 5 companies. 114 of them went to Google. Source: Own capture in Chrome, 19 Dec 2026 · home page and one search, not logged in
+First 60 seconds on blibli.com 167 tracking requests from one browser, sent to 5 companies. 114 of them went to Google. Source: Own capture in Chrome, 19 Dec 2026 · home page and one search, not logged in [Image: QR code to these slides]
 
 ## Slide 19
-You don’t have to like a video. Watching it is enough.
+You don’t have to like a video. Watching it is enough. [Image: QR code to these slides]
 
 ## Slide 20
-[Image: NYT via NZ Herald, Dec 2021] NYT via NZ Herald · Dec 2021
+[Image: NYT via NZ Herald, Dec 2021] NYT via NZ Herald · Dec 2021 [Image: QR code to these slides]
 
 ## Slide 21
-Indonesia, 2025 229 million people online. Each of them leaves rows like these, all day. Source: APJII 2025, via detikInet, 6 Aug 2025
+Indonesia, 2025 229 million people online. Each of them leaves rows like these, all day. Source: APJII 2025, via detikInet, 6 Aug 2025 [Image: QR code to these slides]
 
 ## Slide 22
-What is all this tracking for?
+What is all this tracking for? [Image: QR code to these slides]
 
 ## Slide 23
-Use 1 · Make the product better [Illustration: A funnel as three shrinking bars, example numbers: 100 people saw the product, 12 clicked (88 left here), 2 paid (10 left here).]
+Use 1 · Make the product better [Illustration: A funnel as three shrinking bars, example numbers: 100 people saw the product, 12 clicked (88 left here), 2 paid (10 left here).] [Image: QR code to these slides]
 
 ## Slide 24
-Use 2 · Sell ads 97.6% of Meta’s revenue in 2025 came from ads: $196 billion of $201 billion. Source: Meta full-year 2025 results, 28 Jan 2026
+Use 2 · Sell ads 97.6% of Meta’s revenue in 2025 came from ads: $196 billion of $201 billion. Source: Meta full-year 2025 results, 28 Jan 2026 [Image: QR code to these slides]
 
 ## Slide 25
-“If you’re not paying for the product, you are the product.” Andrew Lewis (blue_beetle) on MetaFilter, 2010 · the idea goes back to a 1973 video about TV
+“If you’re not paying for the product, you are the product.” Andrew Lewis (blue_beetle) on MetaFilter, 2010 · the idea goes back to a 1973 video about TV [Image: QR code to these slides]
 
 ## Slide 26
-Part 2 / 5 Data pipeline
+Part 2 / 5 Data pipeline [Image: QR code to these slides]
 
 ## Slide 27
-[Illustration: How data storage grew, in six steps. Step 1 is paper. Limit: Hard to search. Easy to lose. Steps 2 to 6 are still hidden.]
+[Illustration: How data storage grew, in six steps. Step 1 is paper. Limit: Hard to search. Easy to lose. Steps 2 to 6 are still hidden.] [Image: QR code to these slides]
 
 ## Slide 28
-[Illustration: How data storage grew, in six steps. So far: paper. Now step 2: digital files. Limit: Files everywhere, one copy per person. Steps 3 to 6 are still hidden.]
+[Illustration: How data storage grew, in six steps. So far: paper. Now step 2: digital files. Limit: Files everywhere, one copy per person. Steps 3 to 6 are still hidden.] [Image: QR code to these slides]
 
 ## Slide 29
-[Illustration: How data storage grew, in six steps. So far: paper, digital files. Now step 3: spreadsheet. Limit: Stops at 1,048,576 rows per sheet. One person edits at a time. Steps 4 to 6 are still hidden.]
+[Illustration: How data storage grew, in six steps. So far: paper, digital files. Now step 3: spreadsheet. Limit: Stops at 1,048,576 rows per sheet. One person edits at a time. Steps 4 to 6 are still hidden.] [Image: QR code to these slides]
 
 ## Slide 30
-Excel, one sheet 1,048,576 rows: the most one sheet can hold. About 6,300 one-minute visits to Blibli would fill it. Source: Microsoft Excel specifications and limits · own Blibli capture (167 requests a minute)
+Excel, one sheet 1,048,576 rows: the most one sheet can hold. About 6,300 one-minute visits to Blibli would fill it. Source: Microsoft Excel specifications and limits · own Blibli capture (167 requests a minute) [Image: QR code to these slides]
 
 ## Slide 31
-[Illustration: How data storage grew, in six steps. So far: paper, digital files, spreadsheet. Now step 4: database. Limit: One machine runs out of disk and power. Steps 5 and 6 are still hidden.]
+[Illustration: How data storage grew, in six steps. So far: paper, digital files, spreadsheet. Now step 4: database. Limit: One machine runs out of disk and power. Steps 5 and 6 are still hidden.] [Image: QR code to these slides]
 
 ## Slide 32
-[Illustration: Schema first, then an index. Left: a customers table whose header row is the schema: customer_id INT, name TEXT, city TEXT, joined DATE, with three example rows and a note of 1,000,000 rows in all. Right: finding customer 742315 two ways. Without an index the database reads up to 1,000,000 rows, one by one. With an index, highlighted, it takes about 20 steps down a tree. Footer: like the index at the back of a book.]
+[Illustration: Schema first, then an index. Left: a customers table whose header row is the schema: customer_id INT, name TEXT, city TEXT, joined DATE, with three example rows and a note of 1,000,000 rows in all. Right: finding customer 742315 two ways. Without an index the database reads up to 1,000,000 rows, one by one. With an index, highlighted, it takes about 20 steps down a tree. Footer: like the index at the back of a book.] [Image: QR code to these slides]
 
 ## Slide 33
-[Illustration: How data storage grew, in six steps. So far: paper, digital files, spreadsheet, database. Now step 5: database cluster. Limit: Big questions still take hours. Step 6 is still hidden.]
+[Illustration: How data storage grew, in six steps. So far: paper, digital files, spreadsheet, database. Now step 5: database cluster. Limit: Big questions still take hours. Step 6 is still hidden.] [Image: QR code to these slides]
 
 ## Slide 34
-[Illustration: How data storage grew, in six steps. So far: paper, digital files, spreadsheet, database, database cluster. Now step 6: parallel processing. Cost: Pay for every machine you use.]
+[Illustration: Step 5 up close: rent a computer by the hour. A cloud provider’s data centre holds many virtual machines; one is yours, for example 8 vCPU, 32 GB RAM and a 500 GB disk, billed per hour. Limit: still one machine.] [Image: QR code to these slides]
 
 ## Slide 35
-The bill $72,000 Cloud bill for the startup Milkie Way after about two hours of testing. Source: The Register, 10 Dec 2020
+[Illustration: Step 5 up close: rent more machines and split the data. The app reads and writes to a database cluster of three VMs that works like one database. Each VM keeps part of the orders (January to April, May to August, September to December) and a copy of another VM’s part in case one dies.] [Image: QR code to these slides]
 
 ## Slide 36
-Data infrastructure is expensive.
+[Illustration: How data storage grew, in six steps. So far: paper, digital files, spreadsheet, database, database cluster. Now step 6: parallel processing. Cost: Pay for every machine you use.] [Image: QR code to these slides]
 
 ## Slide 37
-[Illustration: Data pipeline from a tap to a number: sources (surveys, cashiers, apps) flow into 1 Collect, 2 Store, 3 Transform and 4 Use.]
+[Illustration: Step 6 up close: one question, every machine at once. A SQL query (total per province) goes to a coordinator, which splits the work across four VMs. Each VM scans only its own part at the same time and sends back a partial sum; the coordinator adds them up. This is massively parallel processing (MPP), used by BigQuery, Redshift, Snowflake and Trino.] [Image: QR code to these slides]
 
 ## Slide 38
-When the data is wrong $110 million Revenue Unity expected to lose in 2022 after its ad-targeting tool went wrong, partly from bad data sent by one large customer. Source: Unity Q1 2022 results remarks and SEC filing, 10 May 2022
+[Illustration: Step 6 up close: many clusters, one copy of the data. Three compute clusters (dashboards, busy every morning; nightly jobs; data science, switched off with no computer bill) all read the same object storage, where every table is kept once as Parquet files. Storage and computers are rented separately, and each cluster grows, shrinks or switches off on its own.] [Image: QR code to these slides]
 
 ## Slide 39
-[Image: Game Developer, 11 May 2022] Game Developer · 11 May 2022
+[Illustration: From a tap to a number: extract, load, transform. 1 Sources: app and web events, the app database, files and APIs. 2 Ingest: an event queue, change data capture, batch loads. 3 Store: a data lake of raw files and a warehouse (raw, staging, marts). 4 Transform: SQL models, in batches or as a stream. 5 Serve: dashboards, ML models, and back to the app. Across all steps: orchestrate, test, document.] [Image: QR code to these slides]
 
 ## Slide 40
-Nothing crashed. The data was just wrong.
+[Illustration: A free tool for every step, all open source. Ingest: Apache Kafka, Apache NiFi; Store: PostgreSQL, Apache Parquet, ClickHouse; Transform: Apache Spark, Trino, Apache Flink, DuckDB; Serve: Apache Superset, Metabase, Grafana. Orchestrate: Apache Airflow, Prefect. Spark, Trino and DuckDB are highlighted as the engines that split work across cores or machines.] [Image: QR code to these slides]
 
 ## Slide 41
-Part 3 / 5 Data security
+[Illustration: Benchmark on one laptop, 20 million rows from the same CSV file. pandas took 7.8 seconds and peaked at 2.4 GB of memory. DuckDB took 1.2 seconds and peaked at 1.5 GB, 6.6 times faster, with the same result.] [Image: QR code to these slides]
 
 ## Slide 42
-August 2024 4.7 million civil servants’ records offered for sale on a hacker forum for $10,000. Source: detikFinance, CNN Indonesia, Kontan, Aug 2024
+The bill $72,000 Cloud bill for the startup Milkie Way after about two hours of testing. Source: The Register, 10 Dec 2020 [Image: QR code to these slides]
 
 ## Slide 43
-[Image: TechCrunch, 2 May 2023] TechCrunch · 2 May 2023
+Data infrastructure is expensive. [Image: QR code to these slides]
 
 ## Slide 44
-Part 4 / 5 AI
+When the data is wrong $110 million Revenue Unity expected to lose in 2022 after its ad-targeting tool went wrong, partly from bad data sent by one large customer. Source: Unity Q1 2022 results remarks and SEC filing, 10 May 2022 [Image: QR code to these slides]
 
 ## Slide 45
-[Illustration: AI changes three things. Who writes the code: before engineers, now anyone who can ask. What data gets in: before tables, now photos, voice, PDFs and chats. Who asks the questions: before people who know SQL, now anyone, in plain language.]
+[Image: Game Developer, 11 May 2022] Game Developer · 11 May 2022 [Image: QR code to these slides]
 
 ## Slide 46
-“In a year, maybe less, anyone will write code as well as I do.” Boris Cherny, creator of Claude Code · paraphrased from the video description Hyperbolic AI · 22 Nov 2026
+Nothing crashed. The data was just wrong. [Image: QR code to these slides]
 
 ## Slide 47
-[Illustration: Bar chart of pull requests opened by AI coding agents on public GitHub each month, from Jun 2025 (0.49M) to Nov 2026 (1.44M), peaking at 1.68M in Oct 2026.]
+Part 3 / 5 Data security [Image: QR code to these slides]
 
 ## Slide 48
-GitHub, September 2026 40% of pull requests started with an AI agent’s first draft. In March it was 17%. Source: GitHub Octoverse, 28 Oct 2026
+August 2024 4.7 million civil servants’ records offered for sale on a hacker forum for $10,000. Source: detikFinance, CNN Indonesia, Kontan, Aug 2024 [Image: QR code to these slides]
 
 ## Slide 49
-[Image: Semafor, 24 Apr 2026] Semafor · 24 Apr 2026
+[Image: TechCrunch, 2 May 2023] TechCrunch · 2 May 2023 [Image: QR code to these slides]
 
 ## Slide 50
-[Image: Dexerto, 11 Dec 2026] Dexerto · 11 Dec 2026
+Part 4 / 5 AI [Image: QR code to these slides]
 
 ## Slide 51
-Zero lines of code. Thousands of dollars in AI tokens. Source: Decrypt, 16 Dec 2026 · xQc on X
+[Illustration: AI changes three things. Who writes the code: before engineers, now anyone who can ask. What data gets in: before tables, now photos, voice, PDFs and chats. Who asks the questions: before people who know SQL, now anyone, in plain language.] [Image: QR code to these slides]
 
 ## Slide 52
-Including code that deletes your database.
+“In a year, maybe less, anyone will write code as well as I do.” Boris Cherny, creator of Claude Code · paraphrased from the video description Hyperbolic AI · 22 Nov 2026 [Image: QR code to these slides]
 
 ## Slide 53
-[Image: Tom’s Hardware, 21 Jul 2025] Tom’s Hardware · 21 Jul 2025
+[Illustration: Bar chart of pull requests opened by AI coding agents on public GitHub each month, from Jun 2025 (0.49M) to Nov 2026 (1.44M), peaking at 1.68M in Oct 2026.] [Image: QR code to these slides]
 
 ## Slide 54
-[Illustration: AI is one more user with access to your data. An access list drawn as four ID cards: analyst can read, app can read and write, new hire gets test data only, and and one more card, the AI agent, also gets test data only.]
+GitHub, September 2026 40% of pull requests started with an AI agent’s first draft. In March it was 17%. Source: GitHub Octoverse, 28 Oct 2026 [Image: QR code to these slides]
 
 ## Slide 55
-Demo · “total spend per customer, with their city” SELECT c.name, MAX(a.city) AS city, SUM(o.total) AS spend FROM customers c JOIN addresses a ON a.customer_id = c.id JOIN orders o ON o.customer_id = c.id GROUP BY c.name;
+[Image: Semafor, 24 Apr 2026] Semafor · 24 Apr 2026 [Image: QR code to these slides]
 
 ## Slide 56
-[Illustration: Budi spent 200,000 but the query says 600,000. Budi has one order of 200,000 and three addresses. Joining orders to addresses gives three rows of 200,000, so the sum is 600,000. Each address copies the order once.]
+[Image: Dexerto, 11 Dec 2026] Dexerto · 11 Dec 2026 [Image: QR code to these slides]
 
 ## Slide 57
-[Illustration: AI reads a photo of a handwritten hardware shop receipt with a total of 85.000 and turns it into a table row, but the row says 35,000: the 8 was read as a 3.]
+Zero lines of code. Thousands of dollars in AI tokens. Source: Decrypt, 16 Dec 2026 · xQc on X [Image: QR code to these slides]
 
 ## Slide 58
-“How many active users did we have last month?”
+Including code that deletes your database. [Image: QR code to these slides]
 
 ## Slide 59
-Active how? Jakarta time or Sydney time?
+[Image: Tom’s Hardware, 21 Jul 2025] Tom’s Hardware · 21 Jul 2025 [Image: QR code to these slides]
 
 ## Slide 60
-[Image: The Guardian, 16 Feb 2024] The Guardian · 16 Feb 2024
+[Illustration: AI is one more user with access to your data. An access list drawn as four ID cards: analyst can read, app can read and write, new hire gets test data only, and and one more card, the AI agent, also gets test data only.] [Image: QR code to these slides]
 
 ## Slide 61
-AI-ready data = clean data.
+Asked AI · “total spend per customer, with their city” SELECT c.name, MAX(a.city) AS city, SUM(o.total) AS spend FROM customers c JOIN addresses a ON a.customer_id = c.id JOIN orders o ON o.customer_id = c.id GROUP BY c.name; [Image: QR code to these slides]
 
 ## Slide 62
-[Image: TechRadar, 6 Mar 2024] TechRadar · 6 Mar 2024
+[Illustration: Budi spent 200,000 but the query says 600,000. Budi has one order of 200,000 and three addresses. Joining orders to addresses gives three rows of 200,000, so the sum is 600,000. Each address copies the order once.] [Image: QR code to these slides]
 
 ## Slide 63
-A year later, Klarna was hiring people again. Source: Entrepreneur, 9 May 2025
+[Illustration: AI reads a photo of a handwritten hardware shop receipt with a total of 85.000 and turns it into a table row, but the row says 35,000: the 8 was read as a 3.] [Image: QR code to these slides]
 
 ## Slide 64
-Soon AI will do part of the thinking too.
+“How many active users did we have last month?” [Image: QR code to these slides]
 
 ## Slide 65
-So focus on what matters.
+Active how? Jakarta time or Sydney time? [Image: QR code to these slides]
 
 ## Slide 66
-Part 5 / 5 Career
+[Image: The Guardian, 16 Feb 2024] The Guardian · 16 Feb 2024 [Image: QR code to these slides]
 
 ## Slide 67
-[Illustration: Data jobs splitting over time. Then: report analyst, statistician, database admin. Later: BI developer, data analyst, data scientist, data engineer, data architect. Now: many narrower roles such as data product manager, product analyst, AI engineer, ML engineer, MLOps engineer, analytics engineer, data platform engineer, data quality engineer, data governance, privacy engineer, and more. A yellow path marks the speaker: statistician, data engineer, analytics engineer, and now data and ML engineer.]
+AI-ready data = clean data. [Image: QR code to these slides]
 
 ## Slide 68
-Fastest-growing jobs to 2032 10 of 15 are digital or data roles, according to the employers surveyed. Source: World Economic Forum, Future of Jobs Report 2027, 3 Dec 2026
+[Image: TechRadar, 6 Mar 2024] TechRadar · 6 Mar 2024 [Image: QR code to these slides]
 
 ## Slide 69
-Indonesia, employers expect by 2032 +38% AI and machine learning specialists. Data entry clerks: down 22%. Source: World Economic Forum, Future of Jobs Report 2027, Indonesia profile
+A year later, Klarna was hiring people again. Source: Entrepreneur, 9 May 2025 [Image: QR code to these slides]
 
 ## Slide 70
-Ages 22 to 25 · most AI-exposed jobs 19% below expected employment, data to June 2026. Experienced workers in the same jobs: no gap. Source: Stanford Digital Economy Lab, “Canaries in the Coal Mine?”, update Aug 2026
+Soon AI will do part of the thinking too. [Image: QR code to these slides]
 
 ## Slide 71
-Call center study 2 months New agents with AI worked as well as agents with 6+ months of experience without it. Source: Brynjolfsson, Li, Raymond, “Generative AI at Work”, Quarterly Journal of Economics 2025
+So focus on what matters. [Image: QR code to these slides]
 
 ## Slide 72
-Where to start Critical thinking.
+Part 5 / 5 Career [Image: QR code to these slides]
 
 ## Slide 73
-[Illustration: Skills map in two columns. Left, learn enough to check AI's work: SQL and database design, Python, Git, web and API basics, data pipeline basics. Right, highlighted, where you add value: asking the right question, checking the numbers, writing clearly, working with people.]
+[Illustration: Data jobs splitting over time. Then: report analyst, statistician, database admin. Later: BI developer, data analyst, data scientist, data engineer, data architect. Now: many narrower roles such as data product manager, product analyst, AI engineer, ML engineer, MLOps engineer, analytics engineer, data platform engineer, data quality engineer, data governance, privacy engineer, and more. A yellow path marks the speaker: statistician, data engineer, analytics engineer, and now data and ML engineer.] [Image: QR code to these slides]
 
 ## Slide 74
-My last three jobs were never posted.
+Fastest-growing jobs to 2032 10 of 15 are digital or data roles, according to the employers surveyed. Source: World Economic Forum, Future of Jobs Report 2027, 3 Dec 2026 [Image: QR code to these slides]
 
 ## Slide 75
-[Illustration: Every one came from a person. Four rows, each an arrow from a person to a job: a former colleague from Bukalapak led to ZEALS, a junior from my campus led to Insight Timer, someone at my internal tech talk led to dibimbing, and a friend at LampungDev led to today's talk.]
+Indonesia, employers expect by 2032 +38% AI and machine learning specialists. Data entry clerks: down 22%. Source: World Economic Forum, Future of Jobs Report 2027, Indonesia profile [Image: QR code to these slides]
 
 ## Slide 76
-[Illustration: Do good work, and let people see it. A dark stage with one hard yellow spotlight on a small figure at a podium, and rows of audience heads in the foreground, watching.]
+Ages 22 to 25 · most AI-exposed jobs 19% below expected employment, data to June 2026. Experienced workers in the same jobs: no gap. Source: Stanford Digital Economy Lab, “Canaries in the Coal Mine?”, update Aug 2026 [Image: QR code to these slides]
 
 ## Slide 77
-[Illustration: Build something people actually use. A tilted browser window shows the dashboard of Nakama, an open-source AI agent platform by Ahmad Rosid from Metro, Lampung. On GitHub it has 889 stars, 162 forks and an MIT license, checked 19 December 2026.]
+Call center study 2 months New agents with AI worked as well as agents with 6+ months of experience without it. Source: Brynjolfsson, Li, Raymond, “Generative AI at Work”, Quarterly Journal of Economics 2025 [Image: QR code to these slides]
 
 ## Slide 78
-Challenge [Illustration: Three steps, left to right. One: pick data you care about, a data file with a table. Two: analyze it, a bar chart with one bar circled. Three, highlighted: post it, three badges for GitHub, LinkedIn and Threads. Footer: write it in English, the market is global.]
+Where to start Critical thinking. [Image: QR code to these slides]
 
 ## Slide 79
-Take home 1Data is made by what people do. 2Bigger data needs bigger tools, and bigger bills. 3AI does more of the work. You choose what matters.
+[Illustration: Skills map in two columns. Left, learn enough to check AI's work: SQL and database design, Python, Git, web and API basics, data pipeline basics. Right, highlighted, where you add value: asking the right question, checking the numbers, writing clearly, working with people.] [Image: QR code to these slides]
 
 ## Slide 80
-Thank you. Questions → [Image: QR tukangdata.com] tukangdata.com Thosan Girisona · Seceng
+My last three jobs were never posted. [Image: QR code to these slides]
+
+## Slide 81
+[Illustration: Every one came from a person. Four rows, each an arrow from a person to a job: a former colleague from Bukalapak led to ZEALS, a junior from my campus led to Insight Timer, someone at my internal tech talk led to dibimbing, and a friend at LampungDev led to today's talk.] [Image: QR code to these slides]
+
+## Slide 82
+[Illustration: Do good work, and let people see it. A dark stage with one hard yellow spotlight on a small figure at a podium, and rows of audience heads in the foreground, watching.] [Image: QR code to these slides]
+
+## Slide 83
+[Illustration: Build something people actually use. A tilted browser window shows the dashboard of Nakama, an open-source AI agent platform by Ahmad Rosid from Metro, Lampung. On GitHub it has 889 stars, 162 forks and an MIT license, checked 19 December 2026.] [Image: QR code to these slides]
+
+## Slide 84
+Challenge [Illustration: Three steps, left to right. One: pick data you care about, a data file with a table. Two: analyze it, a bar chart with one bar circled. Three, highlighted: post it, three badges for GitHub, LinkedIn and Threads. Footer: write it in English, the market is global.] [Image: QR code to these slides]
+
+## Slide 85
+Take home 1Data is made by what people do. 2Bigger data needs bigger tools, and bigger bills. 3AI does more of the work. You choose what matters. [Image: QR code to these slides]
+
+## Slide 86
+Thank you. Questions → [Image: QR tukangdata.com] tukangdata.com Thosan Girisona · Seceng [Image: QR code to these slides]
 
 ## Sources
 - [ATT popup · $10 billion](https://www.cnbc.com/2022/02/02/facebook-says-apple-ios-privacy-change-will-cost-10-billion-this-year.html): CNBC, 2 Feb 2022 · MacRumors, 3 Feb 2022 (estimate by Meta’s CFO)
@@ -255,6 +273,8 @@ Thank you. Questions → [Image: QR tukangdata.com] tukangdata.com Thosan Giriso
 - [Meta ad revenue](https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx): Meta full-year 2025 results, 28 Jan 2026
 - [You are the product](https://quoteinvestigator.com/2017/07/16/product/): Andrew Lewis (blue_beetle), MetaFilter, 26 Aug 2010 · Quote Investigator
 - [Excel limit](https://support.microsoft.com/en-us/office/excel-specifications-and-limits-1672b34d-7043-467e-8e27-269d656771c3): Microsoft, Excel specifications and limits: 1,048,576 rows per sheet
+- [pandas vs DuckDB](https://thosangs.github.io/uinril-2026/bench/): Own test, 19 Dec 2026: 20 million synthetic rows, Apple M2 with 8 cores and 16 GB RAM, pandas 3.1.2 and DuckDB 2.0.1, median of 3 runs. Script: thosangs.github.io/uinril-2026/bench/
+- Open-source tool logos: Simple Icons 16.41.0 (CC0 icon data); names and logos belong to their projects
 - [$72,000 cloud bill](https://www.theregister.com/2020/12/10/google_cloud_over_run/): The Register, 10 Dec 2020
 - [Unity $110 million](https://s205.q4cdn.com/200788659/files/doc_events/2022/05/Q1-2022-Prepared-Remarks.pdf): Unity Q1 2022 remarks and SEC filing, 10 May 2022 · Game Developer, 11 May 2022
 - [BKN civil-servant data](https://finance.detik.com/berita-ekonomi-bisnis/d-7484912/geger-data-4-7-juta-asn-bocor-dan-dijual-rp-159-juta): detikFinance, 12 Aug 2024 · CNN Indonesia · Kontan
