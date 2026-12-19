@@ -143,3 +143,11 @@ html.print-pdf .reveal .slides .pdf-page > section { width: 1920px !important; h
 /* QR to the published slides, top right of every slide */
 .reveal .qr-corner { position: absolute; top: 34px; right: 34px; z-index: 60; display: block; padding: 10px; background: #fff; line-height: 0; }
 .reveal .qr-corner img { display: block; width: 145px; height: 145px; margin: 0; }
+
+/* Full-screen button (deck/controls.js). Fixed to the window, outside the scaled slides. */
+.ctl { position: fixed; left: 16px; bottom: 16px; z-index: 200; display: flex; gap: 8px; opacity: 0; pointer-events: none; transition: opacity .25s; }
+body.ctl-on .ctl { opacity: 1; pointer-events: auto; }
+body:not(.ctl-on) .reveal { cursor: none; }
+.ctl button { display: flex; align-items: center; gap: 8px; padding: 8px 12px; background: var(--ink); color: var(--paper); border: 2px solid var(--paper); font-family: 'JBM'; font-weight: 700; font-size: 15px; cursor: pointer; }
+.ctl button:hover, .ctl button:focus-visible { background: var(--kuning); color: var(--ink); border-color: var(--kuning); outline: none; }
+@media print { .ctl { display: none !important; } }
