@@ -14,7 +14,7 @@ Key points, each sourced on the slides:
 
 ## Slides
 
-- [Slides (reveal.js)](https://thosangs.github.io/uinril-2026/): 87 slides, one point per slide. Use the arrow keys; Esc shows an overview.
+- [Slides (reveal.js)](https://thosangs.github.io/uinril-2026/): 76 slides, one point per slide. Use the arrow keys; Esc shows an overview.
 - [Full slide text](https://thosangs.github.io/uinril-2026/llms-full.txt): the text of every slide, with descriptions of each illustration and the source list.
 - [pandas vs DuckDB benchmark](https://thosangs.github.io/uinril-2026/bench/): the script and raw results behind the benchmark slide.
 

@@ -151,3 +151,25 @@ body:not(.ctl-on) .reveal { cursor: none; }
 .ctl button { display: flex; align-items: center; gap: 8px; padding: 8px 12px; background: var(--ink); color: var(--paper); border: 2px solid var(--paper); font-family: 'JBM'; font-weight: 700; font-size: 15px; cursor: pointer; }
 .ctl button:hover, .ctl button:focus-visible { background: var(--kuning); color: var(--ink); border-color: var(--kuning); outline: none; }
 @media print { .ctl { display: none !important; } }
+
+/* split: headline or number on the left, news screenshot (or the Blibli log) on the right */
+.split .sp-l { position: absolute; left: 120px; width: 600px; top: 100px; bottom: 150px; display: flex; flex-direction: column; justify-content: center; }
+.split .sp-l .kicker { margin-bottom: 30px; }
+.split .sp-n { font-weight: 900; font-stretch: 62%; line-height: .84; letter-spacing: -.02em; }
+.split .sp-line { font-size: 36px; line-height: 1.25; margin-top: 30px; }
+.split .sp-l h2 { margin: 0; font-weight: 900; font-stretch: 68%; text-transform: uppercase; line-height: .92; letter-spacing: -.005em; }
+.split .sp-src { max-width: 600px; }
+.split .sp-shot { right: auto; }
+.split .sp-shot img { object-fit: fill; transform: none; }
+.split .sp-log { left: 780px; top: 216px; width: 1008px; height: 716px; }
+.split .sp-log .rows { font-size: 24px; padding: 0 22px; }
+
+/* multi: two or three stats on one slide */
+.multi .mt { position: absolute; left: 120px; right: 260px; top: 96px; }
+.multi .mt h2 { margin: 30px 0 0; font-weight: 900; font-stretch: 68%; text-transform: uppercase; font-size: 104px; line-height: .92; }
+.multi .mcols { position: absolute; left: 120px; right: 120px; top: 250px; bottom: 150px; display: grid; align-items: start; align-content: center; }
+.multi .mcols.has-title { top: 400px; bottom: 120px; }
+.multi .mc { border-left: 8px solid var(--paper); padding-left: 34px; }
+.multi .mc-who { font-family: 'JBM'; font-weight: 700; font-size: 24px; letter-spacing: .1em; text-transform: uppercase; color: var(--abu2); }
+.multi .mc-n { font-weight: 900; font-stretch: 62%; line-height: .84; letter-spacing: -.02em; margin-top: 22px; white-space: nowrap; }
+.multi .mc-line { font-size: 34px; line-height: 1.25; margin-top: 26px; }
