@@ -173,3 +173,10 @@ body:not(.ctl-on) .reveal { cursor: none; }
 .multi .mc-who { font-family: 'JBM'; font-weight: 700; font-size: 24px; letter-spacing: .1em; text-transform: uppercase; color: var(--abu2); }
 .multi .mc-n { font-weight: 900; font-stretch: 62%; line-height: .84; letter-spacing: -.02em; margin-top: 22px; white-space: nowrap; }
 .multi .mc-line { font-size: 34px; line-height: 1.25; margin-top: 26px; }
+
+/* end slide: contact card (replaces the tukangdata.com QR) */
+.contact { position: absolute; right: 140px; top: 0; bottom: 0; margin: auto 0; height: fit-content; background: var(--paper); color: var(--ink); box-shadow: 18px 18px 0 var(--kuning); padding: 40px 48px; display: flex; flex-direction: column; gap: 26px; }
+.contact .ct-who { font-family: 'JBM'; font-size: 24px; color: #5b5e64; letter-spacing: .04em; }
+.contact .ct-row { display: flex; align-items: center; gap: 28px; color: var(--ink); text-decoration: none; }
+.contact .ct-row svg { flex: none; }
+.contact .ct-row span { font-family: 'JBM'; font-weight: 700; font-size: 40px; white-space: nowrap; }

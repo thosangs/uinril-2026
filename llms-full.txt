@@ -117,7 +117,7 @@ Challenge [Illustration: Three steps, left to right. One: pick data you care abo
 Take home 1Data is made by what people do. 2Bigger data needs bigger tools, and bigger bills. 3AI does more of the work. You choose what matters. [Image: QR code to these slides]
 
 ## Slide 38
-Thank you. Questions → [Image: QR tukangdata.com] tukangdata.com Thosan Girisona · Seceng [Image: QR code to these slides]
+Thank you. Questions → Thosan Girisona · Seceng seceng@tukangdata.comthosantukangdata.com [Image: QR code to these slides]
 
 ## Sources
 - [ATT popup · $10 billion](https://www.cnbc.com/2022/02/02/facebook-says-apple-ios-privacy-change-will-cost-10-billion-this-year.html): CNBC, 2 Feb 2022 · MacRumors, 3 Feb 2022 (estimate by Meta’s CFO)
