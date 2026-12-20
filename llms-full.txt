@@ -18,7 +18,7 @@ $10 billion What Meta expected to lose in 2022 because of that one popup. The us
 Who am I [Illustration: Photo of the speaker giving a talk, next to his career path as five logos joined by arrows: BPS, Bukalapak, eFishery, ZEALS and Insight Timer, the current one highlighted. Below, a parallel track: mentoring at dibimbing, starting during eFishery and still running today.] [Image: QR code to these slides]
 
 ## Slide 5
-Part 1 / 4 Data [Image: QR code to these slides]
+Part 1 / 3 Data [Image: QR code to these slides]
 
 ## Slide 6
 [Illustration: Three ways data is born. First: census and surveys, someone asks you, once every 10 years. Transactions and tracking are still hidden.] [Image: QR code to these slides]
@@ -42,81 +42,75 @@ blibli.com, not logged in 167 tracking requests in the first 60 seconds, sent to
 You don’t have to like a video. Watching it is enough. [Image: NYT via NZ Herald, Dec 2021] NYT via NZ Herald · Dec 2021 [Image: QR code to these slides]
 
 ## Slide 13
-What it’s for · ads 97.6% of Meta’s revenue in 2025 came from ads: $196 billion of $201 billion. Source: Meta full-year 2025 results, 28 Jan 2026 [Image: QR code to these slides]
+BPS · phone data 1.2 billion domestic tourist trips in 2025, counted from mobile positioning data and a digital survey. Source: BPS, Statistik Wisatawan Nusantara 2025 (30 Apr 2026) · CNBC Indonesia, 2 Feb 2026 [Image: CNBC Indonesia, 2 Feb 2026] CNBC Indonesia · 2 Feb 2026 [Image: QR code to these slides]
 
 ## Slide 14
-“If you’re not paying for the product, you are the product.” Andrew Lewis (blue_beetle) on MetaFilter, 2010 · the idea goes back to a 1973 video about TV [Image: QR code to these slides]
-
-## Slide 15
-Part 2 / 4 Data pipeline [Image: QR code to these slides]
-
-## Slide 16
-[Illustration: How data storage grew, in six steps. So far: paper, digital files, spreadsheet. Now step 4: database. Limit: One machine runs out of disk and power. Steps 5 and 6 are still hidden.] [Image: QR code to these slides]
-
-## Slide 17
-[Illustration: Step 5 up close: rent more machines and split the data. The app reads and writes to a database cluster of three VMs that works like one database. Each VM keeps part of the orders (January to April, May to August, September to December) and a copy of another VM’s part in case one dies.] [Image: QR code to these slides]
-
-## Slide 18
-[Illustration: Step 6 up close: one question, every machine at once. A SQL query (total per province) goes to a coordinator, which splits the work across four VMs. Each VM scans only its own part at the same time and sends back a partial sum; the coordinator adds them up. This is massively parallel processing (MPP), used by BigQuery, Redshift, Snowflake and Trino.] [Image: QR code to these slides]
-
-## Slide 19
-[Illustration: Step 6 up close: many clusters, one copy of the data. Three compute clusters (dashboards, busy every morning; nightly jobs; data science, switched off with no computer bill) all read the same object storage, where every table is kept once as Parquet files. Storage and computers are rented separately, and each cluster grows, shrinks or switches off on its own.] [Image: QR code to these slides]
-
-## Slide 20
-[Illustration: From a tap to a number: extract, load, transform. 1 Sources: app and web events, the app database, files and APIs. 2 Ingest: an event queue, change data capture, batch loads. 3 Store: a data lake of raw files and a warehouse (raw, staging, marts). 4 Transform: SQL models, in batches or as a stream. 5 Serve: dashboards, ML models, and back to the app. Across all steps: orchestrate, test, document.] [Image: QR code to these slides]
-
-## Slide 21
-[Illustration: A free tool for every step, all open source. Ingest: Apache Kafka, Apache NiFi; Store: PostgreSQL, Apache Parquet, ClickHouse; Transform: Apache Spark, Trino, Apache Flink, DuckDB; Serve: Apache Superset, Metabase, Grafana. Orchestrate: Apache Airflow, Prefect. Spark, Trino and DuckDB are highlighted as the engines that split work across cores or machines.] [Image: QR code to these slides]
-
-## Slide 22
-[Illustration: Benchmark on one laptop, 20 million rows from the same CSV file. pandas took 7.8 seconds and peaked at 2.4 GB of memory. DuckDB took 1.2 seconds and peaked at 1.5 GB, 6.6 times faster, with the same result.] [Image: QR code to these slides]
-
-## Slide 23
-When the data is wrong $110 million Revenue Unity expected to lose in 2022 after its ad-targeting tool went wrong, partly from bad data sent by one large customer. Source: Unity Q1 2022 results remarks and SEC filing, 10 May 2022 [Image: Game Developer, 11 May 2022] Game Developer · 11 May 2022 [Image: QR code to these slides]
-
-## Slide 24
-Part 3 / 4 Big data at BPS [Image: QR code to these slides]
-
-## Slide 25
-Phone data · since 2016 1.2 billion domestic tourist trips in 2025, counted from mobile positioning data and a digital survey. Source: BPS, Statistik Wisatawan Nusantara 2025 (30 Apr 2026) · CNBC Indonesia, 2 Feb 2026 [Image: CNBC Indonesia, 2 Feb 2026] CNBC Indonesia · 2 Feb 2026 [Image: QR code to these slides]
-
-## Slide 26
-From the internet E-commerce · January 2024 61 of 136 registered platforms had sent their transaction data to BPS, as PP 80/2019 requires. Booking sites · 2019 test 5 months of daily scraping from two big travel sites by BPS researchers. Hotel occupancy moved like the official rate. Source: BPS news, 16 Dec 2024 (PP 80/2019) · Adhinugroho et al., Politeknik Statistika STIS, Information Research 25(4), 2020 [Image: QR code to these slides]
-
-## Slide 27
 Night lights · BPS research Lights at night track the economy. Until 2020. Source: Andiojaya et al. (BPS), ISI World Statistics Congress 2021 · BPS, Pemodelan Citra Malam untuk Estimasi Kemiskinan Desa, 16 Sep 2022 [Image: BPS, 16 Sep 2022] BPS · 16 Sep 2022 [Image: QR code to these slides]
 
-## Slide 28
-Part 4 / 4 Career [Image: QR code to these slides]
+## Slide 15
+What it’s for · ads 97.6% of Meta’s revenue in 2025 came from ads: $196 billion of $201 billion. Source: Meta full-year 2025 results, 28 Jan 2026 [Image: QR code to these slides]
 
-## Slide 29
+## Slide 16
+“If you’re not paying for the product, you are the product.” Andrew Lewis (blue_beetle) on MetaFilter, 2010 · the idea goes back to a 1973 video about TV [Image: QR code to these slides]
+
+## Slide 17
+Part 2 / 3 Data pipeline [Image: QR code to these slides]
+
+## Slide 18
+[Illustration: How data storage grew, in six steps. So far: paper, digital files, spreadsheet. Now step 4: database. Limit: One machine runs out of disk and power. Steps 5 and 6 are still hidden.] [Image: QR code to these slides]
+
+## Slide 19
+[Illustration: Step 5 up close: rent more machines and split the data. The app reads and writes to a database cluster of three VMs that works like one database. Each VM keeps part of the orders (January to April, May to August, September to December) and a copy of another VM’s part in case one dies.] [Image: QR code to these slides]
+
+## Slide 20
+[Illustration: Step 6 up close: one question, every machine at once. A SQL query (total per province) goes to a coordinator, which splits the work across four VMs. Each VM scans only its own part at the same time and sends back a partial sum; the coordinator adds them up. This is massively parallel processing (MPP), used by BigQuery, Redshift, Snowflake and Trino.] [Image: QR code to these slides]
+
+## Slide 21
+[Illustration: Step 6 up close: many clusters, one copy of the data. Three compute clusters (dashboards, busy every morning; nightly jobs; data science, switched off with no computer bill) all read the same object storage, where every table is kept once as Parquet files. Storage and computers are rented separately, and each cluster grows, shrinks or switches off on its own.] [Image: QR code to these slides]
+
+## Slide 22
+[Illustration: From a tap to a number: extract, load, transform. 1 Sources: app and web events, the app database, files and APIs. 2 Ingest: an event queue, change data capture, batch loads. 3 Store: a data lake of raw files and a warehouse (raw, staging, marts). 4 Transform: SQL models, in batches or as a stream. 5 Serve: dashboards, ML models, and back to the app. Across all steps: orchestrate, test, document.] [Image: QR code to these slides]
+
+## Slide 23
+[Illustration: A free tool for every step, all open source. Ingest: Apache Kafka, Apache NiFi; Store: PostgreSQL, Apache Parquet, ClickHouse; Transform: Apache Spark, Trino, Apache Flink, DuckDB; Serve: Apache Superset, Metabase, Grafana. Orchestrate: Apache Airflow, Prefect. Spark, Trino and DuckDB are highlighted as the engines that split work across cores or machines.] [Image: QR code to these slides]
+
+## Slide 24
+[Illustration: Benchmark on one laptop, 20 million rows from the same CSV file. pandas took 7.8 seconds and peaked at 2.4 GB of memory. DuckDB took 1.2 seconds and peaked at 1.5 GB, 6.6 times faster, with the same result.] [Image: QR code to these slides]
+
+## Slide 25
+When the data is wrong $110 million Revenue Unity expected to lose in 2022 after its ad-targeting tool went wrong, partly from bad data sent by one large customer. Source: Unity Q1 2022 results remarks and SEC filing, 10 May 2022 [Image: Game Developer, 11 May 2022] Game Developer · 11 May 2022 [Image: QR code to these slides]
+
+## Slide 26
+Part 3 / 3 Career [Image: QR code to these slides]
+
+## Slide 27
 [Illustration: Data jobs splitting over time. Then: report analyst, statistician, database admin. Later: BI developer, data analyst, data scientist, data engineer, data architect. Now: many narrower roles such as data product manager, product analyst, AI engineer, ML engineer, MLOps engineer, analytics engineer, data platform engineer, data quality engineer, data governance, privacy engineer, and more. A yellow path marks the speaker: statistician, data engineer, analytics engineer, and now data and ML engineer.] [Image: QR code to these slides]
 
-## Slide 30
+## Slide 28
 Jobs to 2032 · what employers expect World 10 of 15 fastest-growing jobs are digital or data roles. Indonesia +38% AI and machine learning specialists. Indonesia −22% data entry clerks. Source: World Economic Forum, Future of Jobs Report 2027, 3 Dec 2026 (global and Indonesia profile) [Image: QR code to these slides]
 
-## Slide 31
+## Slide 29
 How much code AI writes GitHub · September 2026 40% of pull requests started with an AI agent’s first draft. In March it was 17%. Google · April 2026 75% of Google’s new code is written by AI, then approved by engineers. In 2024 it was 25%. Source: GitHub Octoverse, 28 Oct 2026 · Google blog, 22 Apr 2026 (company claim) [Image: QR code to these slides]
 
-## Slide 32
+## Slide 30
 Juniors and AI The door is narrower. The climb is faster. Ages 22 to 25 · most AI-exposed jobs 19% below expected employment, data to June 2026. Experienced workers: no gap. Call center study 2 months for new agents with AI to work as well as agents with 6+ months of experience without it. Source: Stanford Digital Economy Lab, “Canaries in the Coal Mine?”, update Aug 2026 · Brynjolfsson, Li, Raymond, QJE 2025 [Image: QR code to these slides]
 
-## Slide 33
+## Slide 31
 [Illustration: Skills map in two columns. Left, learn enough to check AI's work: SQL and database design, Python, Git, web and API basics, data pipeline basics. Right, highlighted, where you add value: asking the right question, checking the numbers, writing clearly, working with people.] [Image: QR code to these slides]
 
-## Slide 34
+## Slide 32
 [Illustration: My last three jobs were never posted. Every one came from a person. Four rows, each an arrow from a person to a job: a former colleague from Bukalapak led to ZEALS, a junior from my campus led to Insight Timer, someone at my internal tech talk led to dibimbing, and a friend at LampungDev led to today's talk.] [Image: QR code to these slides]
 
-## Slide 35
+## Slide 33
 [Illustration: Build something people actually use. A tilted browser window shows the dashboard of Nakama, an open-source AI agent platform by Ahmad Rosid from Metro, Lampung. On GitHub it has 889 stars, 162 forks and an MIT license, checked 19 December 2026.] [Image: QR code to these slides]
 
-## Slide 36
+## Slide 34
 Challenge [Illustration: Three steps, left to right. One: pick data you care about, a data file with a table. Two: analyze it, a bar chart with one bar circled. Three, highlighted: post it, three badges for GitHub, LinkedIn and Threads. Footer: write it in English, the market is global.] [Image: QR code to these slides]
 
-## Slide 37
+## Slide 35
 Take home 1Data is made by what people do. 2Bigger data needs bigger tools, and bigger bills. 3AI does more of the work. You choose what matters. [Image: QR code to these slides]
 
-## Slide 38
+## Slide 36
 Thank you. Questions → Thosan Girisona · Seceng seceng@tukangdata.comthosantukangdata.com [Image: QR code to these slides]
 
 ## Sources
@@ -132,9 +126,6 @@ Thank you. Questions → Thosan Girisona · Seceng seceng@tukangdata.comthosantu
 - Open-source tool logos: Simple Icons 16.41.0 (CC0 icon data); names and logos belong to their projects
 - [Unity $110 million](https://s205.q4cdn.com/200788659/files/doc_events/2022/05/Q1-2022-Prepared-Remarks.pdf): Unity Q1 2022 remarks and SEC filing, 10 May 2022 · Game Developer, 11 May 2022
 - [BPS phone location data](https://www.bps.go.id/id/publication/2026/04/30/06948320ebe75b7678b09c56/statistik-wisatawan-nusantara-2025.html): BPS news, 19 Jun 2019 · BPS, Statistik Wisatawan Nusantara 2025, 30 Apr 2026 · CNBC Indonesia, 2 Feb 2026 · BPS decks at UN Big Data conferences, 2019 and 2022
-- [BPS e-commerce data](https://www.bps.go.id/id/news/2024/12/16/660/sosialisasi-penyampaian-data-dan-informasi-pmse.html): BPS news, 16 Dec 2024 (PP 80/2019)
-- [Booking-site test](https://doi.org/10.47989/irpaper885): Adhinugroho et al., Politeknik Statistika STIS, Information Research 25(4), 2020
-- [Rice area survey (KSA)](https://www.bps.go.id/id/publication/2026/08/03/b40248f696f16d51371d326e/luas-panen-dan-produksi-padi-di-indonesia-2025.html): BPS, Luas Panen dan Produksi Padi di Indonesia 2025, 3 Aug 2026
 - [Night-time lights](https://www.bps.go.id/id/publication/2022/09/16/c986ddae513b83bf2999c8de/pemodelan-citra-malam-untuk-estimasi-kemiskinan-desa.html): Andiojaya et al. (BPS), ISI WSC 2021 · BPS, Pemodelan Citra Malam untuk Estimasi Kemiskinan Desa, 16 Sep 2022 · BPS, Night Light Inequality Index, 11 Dec 2023
 - [GitHub 40% of pull requests](https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/): GitHub Octoverse, 28 Oct 2026
 - [Google 75% of new code](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-next-2026-sundar-pichai/): Google blog, 22 Apr 2026 · Semafor, 24 Apr 2026
